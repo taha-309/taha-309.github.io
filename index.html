@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Taha Imran</title>
+  <meta name="description" content="Taha Imran, CS junior at the University of Arizona, looking for a summer 2027 web development internship.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="nav">
+    <div class="container nav-inner">
+      <a href="#top" class="brand"><span class="mark">TI</span> taha<span class="brand-dim">.dev</span></a>
+      <nav class="nav-links">
+        <a href="#about">About</a>
+        <a href="#projects">Projects</a>
+        <a href="#experience">Experience</a>
+        <a href="#skills">Skills</a>
+        <a href="#contact" class="nav-contact">Say hi</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+
+    <!-- HERO -->
+    <section class="hero container">
+      <div class="hero-text">
+        <p class="status"><span class="dot"></span> Open to summer 2027 internships</p>
+        <h1>Hi, I'm Taha.<br>I build <span class="mark-text">web apps</span>.</h1>
+        <p class="tagline">CS junior at the University of Arizona, looking for a summer 2027 web development internship. When I'm not coding, I'm at the gym or talking about cars way too much.</p>
+        <div class="actions">
+          <a class="btn btn-solid" href="mailto:tahaimran@arizona.edu">Email me</a>
+          <a class="btn btn-outline" href="https://github.com/taha-309" target="_blank" rel="noopener">GitHub</a>
+        </div>
+      </div>
+
+      <div class="code-card" aria-label="Quick facts about Taha">
+        <div class="code-bar">
+          <span></span><span></span><span></span>
+          <p>taha.js</p>
+        </div>
+<pre><code><span class="k">const</span> taha = {
+  major: <span class="s">"Computer Science"</span>,
+  minor: <span class="s">"Business Administration"</span>,
+  school: <span class="s">"University of Arizona"</span>,
+  graduating: <span class="s">"May 2028"</span>,
+  from: <span class="s">"Lahore, Pakistan"</span>,
+  into: [<span class="s">"cars"</span>, <span class="s">"gym"</span>, <span class="s">"web apps"</span>],
+  lookingFor: <span class="s">"Summer 2027 web dev internship"</span>,
+};</code></pre>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about" class="section container">
+      <div class="label"><span>01</span>About</div>
+      <div class="content">
+        <!-- ABOUT: rewrite these sentences in your own words. -->
+        <p class="about-text">
+          I grew up in Lahore, Pakistan, and now I'm a CS junior at the University of Arizona with a Business Administration minor.
+          Most of my time goes into building full stack web apps, both for class and at my job with UITS.
+          I like the moment when something you built actually works and people use it.
+          Outside of code, you'll find me at the gym or deep in a car forum.
+        </p>
+
+        <div class="now">
+          <div class="now-item">
+            <p class="now-label">Working on</p>
+            <p>Internal web apps at UITS</p>
+          </div>
+          <div class="now-item">
+            <p class="now-label">Studying</p>
+            <p>CS + Business at UA</p>
+          </div>
+          <div class="now-item">
+            <p class="now-label">Off the clock</p>
+            <p>Lifting and cars</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section id="projects" class="section container">
+      <div class="label"><span>02</span>Projects</div>
+      <div class="content">
+        <div class="project-list">
+
+          <article class="project">
+            <div class="project-top">
+              <span class="project-num">01</span>
+              <span class="project-type">Web app</span>
+              <span class="project-year">2026</span>
+            </div>
+            <h3>FitTrack</h3>
+            <p class="project-sub">CSC 337 group project</p>
+            <p>A fitness tracker for people who actually want to see their progress. Make an account, log your workouts, set goals that update themselves as you train, and check it all on one dashboard. Built it because I'm in the gym anyway.</p>
+            <ul class="tech"><li>Node.js</li><li>Express</li><li>MongoDB</li></ul>
+          </article>
+
+          <article class="project">
+            <div class="project-top">
+              <span class="project-num">02</span>
+              <span class="project-type">Hackathon</span>
+              <span class="project-year">2026</span>
+            </div>
+            <h3>AZ Outbreak Radar</h3>
+            <p class="project-sub">Hack Arizona 2026, team project</p>
+            <p>A web app that uses a machine learning model to spot disease outbreaks in Arizona. One weekend, a lot of caffeine, and a working demo at the end.</p>
+            <ul class="tech"><li>React</li><li>Flask</li><li>Machine learning</li></ul>
+          </article>
+
+          <article class="project">
+            <div class="project-top">
+              <span class="project-num">03</span>
+              <span class="project-type">Hackathon</span>
+              <span class="project-year">2026</span>
+            </div>
+            <h3>Autonomous Tractor Fleet Coordinator</h3>
+            <p class="project-sub">Hack Arizona AGx 2026, team of 3</p>
+            <p>A system for coordinating fleets of self-driving tractors. My job was the problem and domain research: figuring out what farmers actually need before we wrote any code.</p>
+            <ul class="tech"><li>Domain research</li><li>AgTech</li></ul>
+          </article>
+
+          <article class="project">
+            <div class="project-top">
+              <span class="project-num">04</span>
+              <span class="project-type">Low level</span>
+              <span class="project-year">CSC 252</span>
+            </div>
+            <h3>Pong in MIPS Assembly</h3>
+            <p class="project-sub">Course project</p>
+            <p>Pong, written from scratch in MIPS assembly and playable on the MARS bitmap display. No libraries, no game engine, just registers and patience.</p>
+            <ul class="tech"><li>MIPS assembly</li><li>MARS</li></ul>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- EXPERIENCE -->
+    <section id="experience" class="section container">
+      <div class="label"><span>03</span>Experience</div>
+      <div class="content">
+        <ol class="timeline">
+          <li>
+            <h3>IT Developer, UITS (OLA Dev Team)</h3>
+            <p class="place">University of Arizona</p>
+            <p>Full stack work on internal web apps used across the university. Real users, real bugs, real deadlines.</p>
+          </li>
+          <li>
+            <h3>CS Ambassador</h3>
+            <p class="place">University of Arizona</p>
+            <p>Help run outreach events to get younger students into CS, including a car tuning Speed Lab competition for middle schoolers. Cars and code in one event, so yes, I signed up.</p>
+          </li>
+          <li>
+            <h3>Director of Media &amp; Communications</h3>
+            <p class="place">Pakistani Student Association</p>
+            <p>Run the club's social media and event promo, and make sure people actually show up.</p>
+          </li>
+          <li>
+            <h3>UA Science Shadows Program</h3>
+            <p class="place">Google and Wells Fargo</p>
+            <p>Shadowed engineers at both companies to see how real tech teams work day to day.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- SKILLS -->
+    <section id="skills" class="section container">
+      <div class="label"><span>04</span>Skills</div>
+      <div class="content skill-groups">
+        <div>
+          <h3><span class="slash">//</span> Languages</h3>
+          <ul class="tags"><li>Python</li><li>Java</li><li>JavaScript</li><li>HTML/CSS</li></ul>
+        </div>
+        <div>
+          <h3><span class="slash">//</span> Web &amp; Databases</h3>
+          <ul class="tags"><li>Node.js</li><li>Express</li><li>MongoDB</li><li>PostgreSQL</li></ul>
+        </div>
+        <div>
+          <h3><span class="slash">//</span> Tools</h3>
+          <ul class="tags"><li>Git/GitHub</li><li>Docker</li><li>Linux/Bash</li><li>VS Code</li></ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="section container">
+      <div class="label"><span>05</span>Contact</div>
+      <div class="content">
+        <div class="contact-box">
+          <h2>Let's build something.</h2>
+          <p>Hiring for summer 2027, got a project idea, or just want to argue about the best car under $30k? My inbox is open.</p>
+          <div class="actions">
+            <a class="btn btn-solid" href="mailto:tahaimran@arizona.edu">tahaimran@arizona.edu</a>
+            <a class="btn btn-outline" href="https://github.com/taha-309" target="_blank" rel="noopener">github.com/taha-309</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="footer container">
+    <p>&copy; <span id="year">2026</span> Taha Imran. Built by hand in Tucson with HTML, CSS and JS.</p>
+    <a href="#top">Back to top</a>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
